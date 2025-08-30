@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Interview Prep & Problem Solver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['Fira Code', 'monospace'],
+            },
+            colors: {
+              // Light Theme Palette
+              'primary': 'rgb(37 99 235)',              // blue-600: A slightly deeper, more professional blue
+              'primary-focus': 'rgb(29 78 216)',        // blue-700
+              'base-100': 'hsl(0 0% 100%)',             // white: For panels, cards, headers. High contrast.
+              'base-200': 'hsl(240 5% 96%)',            // zinc-100: Main body background. A soft, neutral gray.
+              'base-300': 'hsl(240 6% 90%)',            // zinc-200: Borders, dividers, subtle hovers.
+              'base-content': 'hsl(240 10% 3.9%)',      // zinc-950: Main text for high contrast and readability.
+              
+              // Dark Theme Palette
+              'dark-primary': 'rgb(96 165 250)',
+              'dark-primary-focus': 'rgb(59 130 246)',
+              'dark-base-100': 'hsl(222 47% 11%)',    // slate-900: For panels, cards
+              'dark-base-200': 'hsl(215 28% 17%)',    // slate-800: Main body background
+              'dark-base-300': 'hsl(215 20% 25%)',    // slate-700: Borders, hover accents
+              'dark-content': 'hsl(210 40% 98%)',     // slate-50: Text
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1"
+  }
+}
+</script>
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-base-200 dark:bg-dark-base-200">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
